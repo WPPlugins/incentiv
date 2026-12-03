@@ -1,0 +1,561 @@
+/* Gift Selection Styles - Inline like Product Add-ons */
+.incv-gift-selection-container {
+    background: linear-gradient(135deg, #7c3aed 0%, #a855f7 100%);
+    color: white;
+    padding: 20px;
+    margin: 20px 0;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(102, 126, 234, 0.3);
+    /* Force inline display - prevent modal/popup wrapping */
+    display: block !important;
+    position: static !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+    transform: none !important;
+    z-index: auto !important;
+    width: auto !important;
+    max-width: none !important;
+}
+
+.incv-gift-title {
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+.incv-gift-subtitle {
+    font-size: 14px;
+    margin-bottom: 15px;
+    opacity: 0.95;
+}
+
+.incv-gift-products-table {
+    background: white;
+    border-radius: 6px;
+    overflow: hidden;
+}
+
+.incv-gift-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.incv-gift-product-row {
+    border-bottom: 1px solid #e0e0e0;
+    transition: background-color 0.2s;
+}
+
+.incv-gift-product-row:last-child {
+    border-bottom: none;
+}
+
+.incv-gift-product-row:hover {
+    background-color: #f5f5f5;
+}
+
+.incv-gift-product-row.selected {
+    background-color: #e8f5e9;
+}
+
+.incv-gift-image-cell {
+    width: 60px;
+    padding: 10px;
+}
+
+.incv-gift-image-cell img {
+    width: 50px;
+    max-width: none; /* themes set img{max-width:100%}, which collapsed the thumbnail in narrow product columns */
+    height: 50px;
+    object-fit: cover;
+    border-radius: 4px;
+}
+
+.incv-gift-name-cell {
+    padding: 10px;
+    font-weight: 500;
+    color: #333;
+    font-size: 14px;
+}
+
+.incv-gift-variations-cell {
+    padding: 10px;
+    min-width: 200px;
+}
+
+.incv-simple-product-indicator {
+    color: #999;
+    font-size: 12px;
+    font-style: italic;
+}
+
+.incv-gift-action-cell {
+    padding: 10px;
+    text-align: center;
+    width: 100px;
+}
+
+.incv-gift-select-btn {
+    background: #7c3aed;
+    color: white;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background 0.3s;
+    font-size: 13px;
+}
+
+.incv-gift-select-btn:hover {
+    background: #5568d3;
+}
+
+.incv-gift-select-btn.selected {
+    background: #4CAF50;
+}
+
+.incv-gift-product-row.selected .incv-gift-select-btn {
+    background: #4CAF50;
+}
+
+/* Inline Variation Selectors */
+.incv-variation-selectors {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+.incv-attribute-field {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.incv-attribute-field label {
+    font-size: 12px;
+    color: #000;
+    white-space: nowrap;
+    margin: 0;
+}
+
+.incv-variation-attribute {
+    padding: 6px 10px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-size: 13px;
+    background: white;
+    color: #000 !important;
+    transition: border-color 0.3s;
+    min-width: 120px;
+}
+
+.incv-variation-attribute option {
+    color: #000 !important;
+    background: white;
+}
+
+.incv-variation-attribute:focus {
+    border-color: #7c3aed;
+    outline: none;
+}
+
+/* Gift Badge in Cart */
+.incv-gift-badge {
+    display: inline-block;
+    background: linear-gradient(135deg, #7c3aed 0%, #a855f7 100%);
+    color: white;
+    padding: 3px 10px;
+    border-radius: 12px;
+    font-size: 11px;
+    font-weight: bold;
+    margin-right: 8px;
+}
+
+/* Quantity Controls with +/- Buttons */
+.incv-quantity-control {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    background: #f8f8f8;
+    border-radius: 6px;
+    padding: 4px;
+    border: 1px solid #ddd;
+}
+
+.incv-quantity-btn {
+    width: 32px;
+    height: 32px;
+    border: none;
+    background: #7c3aed;
+    color: white;
+    font-size: 18px;
+    font-weight: bold;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: all 0.2s;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    line-height: 1;
+    padding: 0;
+}
+
+.incv-quantity-btn:hover {
+    background: #5568d3;
+    transform: scale(1.05);
+}
+
+.incv-quantity-btn:active {
+    transform: scale(0.95);
+}
+
+.incv-quantity-btn:disabled {
+    background: #ccc;
+    cursor: not-allowed;
+    opacity: 0.6;
+}
+
+.incv-quantity-input-wrapper input[type="number"] {
+    width: 60px;
+    text-align: center;
+    border: none;
+    background: white;
+    padding: 6px;
+    font-size: 14px;
+    font-weight: 600;
+    color: #333;
+    border-radius: 4px;
+    -moz-appearance: textfield;
+}
+
+.incv-quantity-input-wrapper input[type="number"]::-webkit-inner-spin-button,
+.incv-quantity-input-wrapper input[type="number"]::-webkit-outer-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+}
+
+.incv-quantity-input-wrapper input[type="number"]:focus {
+    outline: 2px solid #7c3aed;
+    outline-offset: -2px;
+}
+
+/* Total Quantity Indicator */
+.incv-total-quantity-indicator {
+    text-align: center;
+    font-weight: 600;
+    transition: background-color 0.3s;
+}
+
+/* Pagination Controls */
+.incv-gift-pagination-controls {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    padding: 10px 0;
+}
+
+.incv-gift-pagination-top {
+    margin-bottom: 10px;
+}
+
+.incv-gift-pagination-bottom {
+    margin-top: 10px;
+}
+
+.incv-pagination-btn {
+    background: rgba(255,255,255,0.9);
+    color: #333;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 13px;
+    transition: all 0.3s;
+}
+
+.incv-pagination-btn:hover:not(:disabled) {
+    background: #fff;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+}
+
+.incv-pagination-btn:disabled {
+    opacity: 0.4;
+    cursor: not-allowed;
+}
+
+.incv-pagination-info {
+    font-size: 13px;
+    font-weight: 500;
+}
+
+/* Prevent gift selection from showing in grid/archive/quick-add contexts */
+.wd-quick-shop .incv-gift-selection-container,
+.wd-add-to-cart-popup .incv-gift-selection-container,
+.product-grid-item .incv-gift-selection-container,
+.product-list-item .incv-gift-selection-container,
+.woodmart-product-categories .incv-gift-selection-container,
+.wd-products .incv-gift-selection-container,
+.wd-products-element .incv-gift-selection-container,
+.products .incv-gift-selection-container:not(.single-product .incv-gift-selection-container),
+.woocommerce ul.products .incv-gift-selection-container,
+.shop-loop-head .incv-gift-selection-container,
+.wd-hover-base .incv-gift-selection-container,
+.wd-hover-icons .incv-gift-selection-container,
+.wd-hover-alt .incv-gift-selection-container,
+.wd-hover-quick .incv-gift-selection-container,
+.wd-grid-g .incv-gift-selection-container,
+.wd-builder-on .incv-gift-selection-container,
+body:not(.single-product) .summary-inner .incv-gift-selection-container {
+    display: none !important;
+}
+
+/* Responsive — mobile */
+@media (max-width: 768px) {
+    .incv-gift-selection-container {
+        padding: 14px;
+        margin: 12px 0;
+        border-radius: 6px;
+    }
+
+    .incv-gift-title {
+        font-size: 16px;
+        text-align: center;
+    }
+
+    .incv-gift-subtitle {
+        font-size: 12px;
+        text-align: center;
+    }
+
+    /* Convert table to card layout on mobile */
+    .incv-gift-table {
+        font-size: 13px;
+    }
+
+    .incv-gift-table thead {
+        display: none;
+    }
+
+    .incv-gift-product-row {
+        display: flex;
+        flex-wrap: wrap;
+        padding: 10px;
+        gap: 8px;
+        align-items: center;
+    }
+
+    .incv-gift-image-cell {
+        width: 60px;
+        padding: 0;
+        flex-shrink: 0;
+    }
+
+    .incv-gift-image-cell img {
+        width: 50px;
+        height: 50px;
+        border-radius: 6px;
+    }
+
+    .incv-gift-name-cell {
+        flex: 1;
+        min-width: 0;
+        padding: 0;
+        font-size: 14px;
+        font-weight: 600;
+    }
+
+    .incv-gift-variations-cell {
+        width: 100%;
+        min-width: 0;
+        padding: 0;
+    }
+
+    .incv-variation-selectors {
+        flex-direction: column;
+        gap: 6px;
+        align-items: stretch;
+    }
+
+    .incv-attribute-field {
+        flex-direction: row;
+        align-items: center;
+        gap: 8px;
+    }
+
+    .incv-attribute-field label {
+        min-width: 50px;
+        font-size: 12px;
+    }
+
+    .incv-variation-attribute {
+        flex: 1;
+        min-width: 0;
+        width: auto;
+    }
+
+    .incv-gift-action-cell {
+        width: 100%;
+        padding: 4px 0 0;
+        text-align: center;
+    }
+
+    .incv-gift-select-btn {
+        width: 100%;
+        padding: 10px;
+        font-size: 14px;
+        border-radius: 6px;
+    }
+
+    .incv-cart-gift-selection-container .incv-gift-products-table {
+        overflow-x: auto;
+    }
+
+    /* Single product page gift — full width below add-to-cart */
+    .single-product .incv-gift-selection-container {
+        margin: 16px -15px;
+        border-radius: 0;
+        width: calc(100% + 30px);
+    }
+}
+
+/* Cart/Checkout Gift Selection */
+.incv-cart-gift-selection-container {
+    margin-bottom: 20px;
+}
+
+.incv-cart-gift-selection-container .incv-gift-title {
+    font-size: 18px;
+}
+
+.incv-cart-gift-selection-container .incv-gift-subtitle {
+    font-size: 14px;
+    margin-bottom: 12px;
+}
+
+.incv-cart-gift-add-btn {
+    white-space: nowrap;
+    min-width: 100px;
+}
+
+.incv-cart-gift-add-btn:disabled {
+    opacity: 0.7;
+    cursor: wait;
+}
+
+.incv-cart-gift-variation-select {
+    max-width: 200px;
+}
+
+/* Gift promo notices */
+.incv-gift-promo-notices {
+    pointer-events: none;
+}
+
+.incv-gift-promo-notice {
+    pointer-events: auto;
+}
+
+/* Cart Gift Attribute Selectors */
+.incv-cart-gift-attributes {
+    min-width: 180px;
+}
+
+.incv-cart-gift-attr-field label {
+    font-weight: 500;
+    color: #333 !important;
+}
+
+.incv-cart-gift-attr-select {
+    transition: border-color 0.3s;
+    /* Force readable colors even when the theme paints selects white-on-white
+       (Woodmart cart/checkout sets light text on form controls). */
+    color: #000 !important;
+    background-color: #fff !important;
+    -webkit-text-fill-color: #000;
+}
+
+.incv-cart-gift-attr-select option {
+    color: #000 !important;
+    background-color: #fff !important;
+}
+
+.incv-cart-gift-attr-select option:disabled {
+    color: #ccc !important;
+}
+
+/* Cart Gift Modal */
+.incv-cart-gift-modal-overlay {
+    animation: incvModalFadeIn 0.3s ease-out;
+}
+
+@keyframes incvModalFadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+.incv-cart-gift-modal-overlay > div {
+    animation: incvModalSlideUp 0.3s ease-out;
+}
+
+@keyframes incvModalSlideUp {
+    from { transform: translateY(20px); opacity: 0; }
+    to { transform: translateY(0); opacity: 1; }
+}
+
+.incv-open-gift-modal-btn:hover {
+    transform: scale(1.05);
+    box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+}
+
+/* ==========================================
+   ALLOCATED DISCOUNT SAVINGS ROW (cart / checkout totals)
+   The money already sits in the product line prices; this row names the
+   rule that produced it so the promotion stays visible.
+   ========================================== */
+.incv-savings-row th,
+.incv-savings-row td {
+    border-top: 1px dashed rgba(124, 58, 237, .35) !important;
+}
+.incv-savings-label {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-weight: 700;
+    color: #7c3aed;
+}
+.incv-savings-label::before {
+    content: "";
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: #7c3aed;
+    flex: none;
+}
+.incv-savings-amount {
+    display: block;
+    font-weight: 800;
+    color: #17b26a;
+    white-space: nowrap;
+}
+.incv-savings-note {
+    display: block;
+    margin-top: 2px;
+    font-size: 11px;
+    font-weight: 400;
+    color: #667085;
+    line-height: 1.35;
+}
+
+/* Incentiv notices carry their own emoji/icon. Hide the theme's notice icon so it
+   doesn't sit on top of the text (most visible in left-to-right themes). */
+.woocommerce-info.incv-discount-notice::before,
+.woocommerce-info.incv-custom-rule-message::before,
+.woocommerce-info.incv-custom-gift-message::before,
+.woocommerce-info.incv-product-gift-notice::before,
+.woocommerce-info.incv-combined-discount-cart-notice::before,
+.woocommerce-info.incv-cart-gift-notice::before {
+    display: none;
+}
